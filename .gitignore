@@ -1,0 +1,10 @@
+# study or example data and everything derived from it
+data/
+outputs/
+
+# third-party code that is downloaded, not redistributed
+third_party/*.py
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
