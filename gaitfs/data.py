@@ -62,13 +62,3 @@ def all_features(window, sensor_set, condition):
     """Every extractor of a window concatenated, in alphabetical order of the extractors."""
     return np.concatenate([feature_matrix(window, name, condition, sensor_set)
                            for name in extractors_for(window)], axis=1)
-
-
-def column_layout(window, n_trials=2, n_sensors=3):
-    """(extractor, dimension, first column) of each block of `all_features`."""
-    layout, start = [], 0
-    for name in extractors_for(window):
-        dim = feature_tensor(window, name).shape[-1]
-        layout.append((name, dim, start))
-        start += n_trials * n_sensors * 8 * dim
-    return layout

@@ -14,8 +14,6 @@ python 02_features.py
 python 03_group_comparisons.py
 python 04_amplitude_speed.py
 python 05_classify_features.py
-python 06_classify_gait_measures.py
-python 09_selected_features.py
 ```
 
 Input and output folders default to `data/` and `outputs/` and can be changed with the
@@ -53,8 +51,6 @@ x points up, y left and z backward.
 | `03_group_comparisons.py` | Mann-Whitney U, Cliff's delta and rank-based ANCOVA (age, sex) with BH-FDR; sensitivity analyses of the gait measures | `stats/` |
 | `04_amplitude_speed.py` | correlation of the amplitude tests with walking speed | `stats/amplitude_speed_tests.csv` |
 | `05_classify_features.py` | 120 nested cross-validated classifiers (RF, SVM, LightGBM) | `classification/results/` |
-| `06_classify_gait_measures.py` | SVM on gait measures alone | `classification/results/` |
-| `09_selected_features.py` | features selected by the waist-plus-feet classifiers | `classification/selected_features_wrl.csv` |
 
 ## Software versions
 

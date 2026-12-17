@@ -2,7 +2,6 @@
 import json
 import os
 import warnings
-from pathlib import Path
 
 import numpy as np
 from lightgbm import LGBMClassifier
@@ -127,7 +126,3 @@ def save_result(name, family, predictions, details):
     os.replace(tmp, path)
     print(f"{name}: accuracy {result['acc']:.3f}  ROC-AUC {result['auc']:.3f}", flush=True)
     return result
-
-
-def load_results(prefix):
-    return [json.loads(p.read_text()) for p in sorted(Path(RESULTS).glob(f"{prefix}*.json"))]
