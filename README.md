@@ -7,6 +7,10 @@ The study data are private. Prepare your own CSV files in the format below befor
 
 ## Quick start
 
+Each script contains its own functions and settings. Run the scripts in order to pass
+data between steps through the files in `outputs/`. Classification (`05`) can run
+as soon as feature extraction (`02`) finishes.
+
 ```
 pip install -r requirements.txt
 python 01_preprocess.py
