@@ -56,8 +56,3 @@ x points up, y left and z backward.
 | `04_amplitude_speed.py` | correlation of the amplitude tests with walking speed | `stats/amplitude_speed_tests.csv` |
 | `05_classify_features.py` | 120 nested cross-validated classifiers (RF, SVM, LightGBM) | `classification/results/` |
 
-## Software versions
-
-The analyses were run with Python 3.13 and the package versions in `requirements.txt`. The
-low-pass filtered signals differ in the last float32 digit between SciPy versions; the paper's
-windows were computed with NumPy 1.26.4, SciPy 1.13.1 and pandas 2.2.2.
