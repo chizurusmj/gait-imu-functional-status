@@ -7,8 +7,6 @@ participants.csv lists the analysed participants, one row each:
     fall_injury    1 = fall or injury reported for the previous year, 0 = none
     age, female    covariates (female: 1 = woman, 0 = man)
     height_cm, weight_kg
-    cs30, tug_s, failed_tests   optional; used only for the participant table and figure 2
-                   (failed_tests: tests not passed joined by "+", e.g. "TUG+Balance")
 
 Participants are kept in the order of their identifiers (sorted as text), which fixes the
 cross-validation folds.

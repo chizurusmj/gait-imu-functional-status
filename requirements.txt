@@ -1,7 +1,6 @@
 numpy==1.26.4
 scipy==1.16.1
 pandas==3.0.5
-openpyxl==3.1.5
 scikit-learn==1.7.2
 statsmodels==0.14.5
 lightgbm==4.6.0
@@ -11,6 +10,3 @@ antropy==0.2.2
 nolds==0.6.3
 pycatch22==0.4.5
 EMD-signal==1.9.0
-numba==0.63.1
-torch==2.8.0
-matplotlib==3.10.5
